@@ -3,3 +3,4 @@
 sdcard/
 __pycache__/
 .env
+include/jam_secrets.h
